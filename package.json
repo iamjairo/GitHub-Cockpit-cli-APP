@@ -40,8 +40,8 @@
   "devDependencies": {
     "@tailwindcss/vite": "^4.2.4",
     "@types/node": "^25.6.0",
-    "@vitejs/plugin-vue": "^6.0.6",
-    "@vitest/coverage-v8": "^4.1.5",
+    "@vitejs/plugin-vue": "^6.0.7",
+    "@vitest/coverage-v8": "^4.1.6",
     "@vitest/ui": "^4.0.18",
     "@vue/test-utils": "^2.4.9",
     "electron": "^41.3.0",
@@ -51,9 +51,9 @@
     "tailwindcss": "^4.2.1",
     "tailwindcss-primeui": "^0.6.1",
     "typescript": "^6.0.3",
-    "vite": "^8.0.10",
+    "vite": "^8.0.13",
     "vitest": "^4.0.18",
-    "vue-tsc": "^3.2.7"
+    "vue-tsc": "^3.3.0"
   },
   "overrides": {
     "app-builder-lib": {
